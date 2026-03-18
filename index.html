@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNEAKER LAB | Premium Footwear</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">SNEAKER<span>LAB</span></a>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active" data-i18n="nav_home">Home</a>
+                <a href="catalog.html" class="nav-link" data-i18n="nav_catalog">Catalog</a>
+                <a href="catalog.html?gender=Men" class="nav-link" data-i18n="nav_men">Men</a>
+                <a href="catalog.html?gender=Women" class="nav-link" data-i18n="nav_women">Women</a>
+                <a href="catalog.html?category=New" class="nav-link" data-i18n="nav_new">New Arrivals</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Contacts</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="kz">KZ</button>
+                </div>
+                <button class="icon-btn search-trigger"><i class="fas fa-search"></i></button>
+                <a href="favorites.html" class="icon-btn">
+                    <i class="far fa-heart"></i>
+                    <span class="badge" id="wishlist-count">0</span>
+                </a>
+                <a href="cart.html" class="icon-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="badge" id="cart-count">0</span>
+                </a>
+                <button class="icon-btn mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="hero-tag" data-i18n="hero_tagline">Summer Collection 2024</p>
+                    <h1 class="hero-title" data-i18n="hero_title">FIND YOUR PERFECT PAIR</h1>
+                    <p class="hero-desc" data-i18n="hero_desc">Discover the latest drops from top brands including Nike,
+                        Adidas, New Balance and more. Premium quality for ultimate comfort.</p>
+                    <div class="hero-btns">
+                        <a href="catalog.html" class="btn btn-primary" data-i18n="hero_shop_now">Shop Now</a>
+                    </div>
+                    <a href="catalog.html?badge=New" class="btn btn-outline">New Arrivals</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Image will be handled in CSS/JS or via img tag -->
+                <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?q=80&w=2000&auto=format&fit=crop"
+                    alt="Hero Sneaker">
+            </div>
+            </div>
+        </section>
+
+        <!-- Brands Block -->
+        <section class="brands section">
+            <div class="container">
+                <div class="brand-grid">
+                    <div class="brand-item">NIKE</div>
+                    <div class="brand-item">ADIDAS</div>
+                    <div class="brand-item">PUMA</div>
+                    <div class="brand-item">NEW BALANCE</div>
+                    <div class="brand-item">CONVERSE</div>
+                    <div class="brand-item">REEBOK</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories section">
+            <div class="container">
+                <h2 class="section-title" data-i18n="cat_title">Shop by Category</h2>
+                <div class="category-grid">
+                    <a href="catalog.html?gender=Men" class="cat-card">
+                        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=800&auto=format&fit=crop"
+                            alt="Men">
+                        <div class="cat-info">
+                            <h3>Men</h3>
+                        </div>
+                    </a>
+                    <a href="catalog.html?gender=Women" class="cat-card">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=800&auto=format&fit=crop"
+                            alt="Women">
+                        <div class="cat-info">
+                            <h3>Women</h3>
+                        </div>
+                    </a>
+                    <a href="catalog.html?category=Running" class="cat-card">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop"
+                            alt="Running">
+                        <div class="cat-info">
+                            <h3>Running</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Products -->
+        <section class="products section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="trending_now">Trending Now</h2>
+                    <a href="catalog.html" class="view-all"><span data-i18n="view_all">View All Products</span> <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="product-grid" id="featured-products">
+                    <!-- Dynamic rendering -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Features -->
+        <section class="features section">
+            <div class="container">
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <i class="fas fa-truck"></i>
+                        <h3 data-i18n="feature_shipping">Free Shipping</h3>
+                        <p data-i18n="feature_shipping_desc">On all orders over $150</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3 data-i18n="feature_secure">Secure Payment</h3>
+                        <p data-i18n="feature_secure_desc">100% secure checkout</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-undo"></i>
+                        <h3 data-i18n="feature_returns">Easy Returns</h3>
+                        <p data-i18n="feature_returns_desc">30 days return policy</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-headset"></i>
+                        <h3 data-i18n="feature_support">24/7 Support</h3>
+                        <p data-i18n="feature_support_desc">We are here to help you</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter section">
+            <div class="container">
+                <div class="newsletter-box">
+                    <h2 data-i18n="news_title">JOIN THE LAB</h2>
+                    <p data-i18n="news_desc">Subscribe to receive updates, access to exclusive deals, and more.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" data-i18n-placeholder="news_placeholder"
+                            required>
+                        <button type="submit" class="btn btn-primary" data-i18n="news_btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">SNEAKER<span>LAB</span></a>
+                    <p data-i18n="footer_desc">The world's premium online sneaker store. Find your style, express yourself.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="footer-title" data-i18n="footer_shop">Shop</h3>
+                    <ul class="footer-links">
+                        <li><a href="catalog.html" data-i18n="view_all">All Products</a></li>
+                        <li><a href="catalog.html?gender=Men" data-i18n="nav_men">Men</a></li>
+                        <li><a href="catalog.html?gender=Women" data-i18n="nav_women">Women</a></li>
+                        <li><a href="catalog.html?badge=Sale" data-i18n="sale">Sales</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title" data-i18n="footer_support">Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="contacts.html" data-i18n="footer_contact">Contact Us</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title" data-i18n="footer_contact">Contact</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Кызылорда, Айтеке Би 29А</li>
+                        <li><i class="fas fa-phone"></i> +7 747 233 43 20</li>
+                        <li><i class="fas fa-envelope"></i> erbolsadibekovvv@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SNEAKER LAB. All rights reserved.</p>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>

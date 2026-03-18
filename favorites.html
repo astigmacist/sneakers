@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist | SNEAKER LAB</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">SNEAKER<span>LAB</span></a>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link" data-i18n="nav_home">Home</a>
+                <a href="catalog.html" class="nav-link" data-i18n="nav_catalog">Catalog</a>
+            </nav>
+            <div class="nav-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="kz">KZ</button>
+                </div>
+                <a href="favorites.html" class="icon-btn active"><i class="fas fa-heart"></i><span class="badge" id="wishlist-count">0</span></a>
+                <a href="cart.html" class="icon-btn"><i class="fas fa-shopping-bag"></i><span class="badge" id="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="wishlist-page section">
+            <h1><span data-i18n="fav_title">Your Favorites</span></h1>
+            <div class="product-grid" id="wishlist-grid">
+                <!-- JS dynamic -->
+            </div>
+            <div id="empty-wishlist" class="empty-state hidden">
+                <i class="far fa-heart"></i>
+                <h3 data-i18n="fav_empty">Your wishlist is empty</h3>
+                <p data-i18n="fav_empty_desc">Save your favorite sneakers for later.</p>
+                <a href="catalog.html" class="btn btn-primary" data-i18n="hero_shop_now">Browse Collection</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">SNEAKER<span>LAB</span></a>
+                    <p data-i18n="footer_desc">The world's premium online sneaker store. Find your style, express yourself.</p>
+                </div>
+                <div>
+                    <h3 class="footer-title" data-i18n="footer_shop">Shop</h3>
+                    <ul class="footer-links">
+                        <li><a href="catalog.html" data-i18n="view_all">All Products</a></li>
+                        <li><a href="catalog.html?gender=Men" data-i18n="nav_men">Men</a></li>
+                        <li><a href="catalog.html?gender=Women" data-i18n="nav_women">Women</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title" data-i18n="footer_support">Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="contacts.html" data-i18n="footer_contact">Contact Us</a></li>
+                        <li><a href="#" data-i18n="footer_support">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title" data-i18n="footer_contact">Contact</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Кызылорда, Айтеке Би 29А</li>
+                        <li><i class="fas fa-phone"></i> +7 747 233 43 20</li>
+                        <li><i class="fas fa-envelope"></i> erbolsadibekovvv@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SNEAKER LAB. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
